@@ -1,0 +1,14 @@
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\bin\Debug\net8.0\laba_oop_2.exe
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\bin\Debug\net8.0\laba_oop_2.deps.json
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\bin\Debug\net8.0\laba_oop_2.runtimeconfig.json
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\bin\Debug\net8.0\laba_oop_2.dll
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\bin\Debug\net8.0\laba_oop_2.pdb
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\obj\Debug\net8.0\laba_oop_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\obj\Debug\net8.0\laba_oop_2.AssemblyInfoInputs.cache
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\obj\Debug\net8.0\laba_oop_2.AssemblyInfo.cs
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\obj\Debug\net8.0\laba_oop_2.csproj.CoreCompileInputs.cache
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\obj\Debug\net8.0\laba_oop_2.dll
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\obj\Debug\net8.0\refint\laba_oop_2.dll
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\obj\Debug\net8.0\laba_oop_2.pdb
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\obj\Debug\net8.0\laba_oop_2.genruntimeconfig.cache
+C:\Users\Witcher\source\repos\laba_oop_2\laba_oop_2\obj\Debug\net8.0\ref\laba_oop_2.dll
